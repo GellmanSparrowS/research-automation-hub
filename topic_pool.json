@@ -378,8 +378,8 @@
       "Sharing notebooks: Binder, nbviewer, and GitHub",
       "From notebook to paper: the publication workflow"
     ],
-    "published": false,
-    "published_date": "2026-11-04T16:05:40.276540"
+    "published": true,
+    "published_date": "2026-12-06T16:55:26.731762"
   },
   {
     "title": "Automating XRD Pattern Analysis with Python",
