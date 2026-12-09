@@ -264,8 +264,8 @@
       "Publishing containers on Docker Hub",
       "Integrating with Jupyter and computational clusters"
     ],
-    "published": false,
-    "published_date": "2026-11-05T16:20:03.240494"
+    "published": true,
+    "published_date": "2026-12-09T23:16:11.714875"
   },
   {
     "title": "Writing Effective Peer Reviews: A Guide for Early-Career Researchers",
