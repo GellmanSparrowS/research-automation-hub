@@ -18,7 +18,7 @@
       "Automation: invoke, fabric",
       "Getting started in 10 minutes"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-29T16:51:00.546886"
   },
   {
@@ -40,7 +40,7 @@
       "Managing references with BibTeX",
       "Common LaTeX errors and how to fix them"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-07T21:37:00.526867"
   },
   {
@@ -63,7 +63,7 @@
       "Exporting for journals: resolution and format",
       "Automating figure generation for multiple samples"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-02T05:35:42.698784"
   },
   {
@@ -86,7 +86,7 @@
       "Script 9-10: Report and figure automation",
       "How to run these on a schedule"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-30T21:03:23.376543"
   },
   {
@@ -108,7 +108,7 @@
       "Connecting everything with relations",
       "Weekly review workflow"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-15T15:31:17.156402"
   },
   {
@@ -131,7 +131,7 @@
       "Evaluating model performance",
       "Deploying models for high-throughput screening"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-23T19:59:54.714509"
   },
   {
@@ -153,7 +153,7 @@
       "Figure preparation: Inkscape and GIMP",
       "Putting it all together: a free writing workflow"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-22T16:06:27.877853"
   },
   {
@@ -175,7 +175,7 @@
       "Organizing your reading notes for future recall",
       "When to read deeply vs when to move on"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-25T18:33:23.764250"
   },
   {
@@ -198,7 +198,7 @@
       "Figure generation with consistent styling",
       "Generating automated PDF reports"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-05T16:56:45.634121"
   },
   {
@@ -219,7 +219,7 @@
       "Talking to your advisor about topic selection",
       "Pivoting when a topic is not working"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-08T20:09:39.172347"
   },
   {
@@ -241,7 +241,7 @@
       "SEO tips so people find your page",
       "Updating your site painlessly"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-04T16:46:18.409911"
   },
   {
@@ -264,7 +264,7 @@
       "Publishing containers on Docker Hub",
       "Integrating with Jupyter and computational clusters"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-09T23:16:11.714875"
   },
   {
@@ -286,31 +286,8 @@
       "How long should a review take?",
       "Building a reviewer profile and getting invited"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-19T17:13:27.500443"
-  },
-  {
-    "title": "Converting Your Thesis into Journal Papers: A Practical Strategy",
-    "slug": "thesis-to-journal-papers",
-    "description": "How to break down your PhD thesis into publishable journal articles: choosing angles, restructuring content, and targeting journals.",
-    "keywords": [
-      "thesis",
-      "journal papers",
-      "phd",
-      "publication strategy",
-      "academic writing"
-    ],
-    "outline": [
-      "Thesis vs journal paper: key differences",
-      "Identifying publishable units in your thesis",
-      "Restructuring chapters into paper format",
-      "Choosing target journals for each paper",
-      "Handling overlapping content and self-citation",
-      "Timeline: when to start converting",
-      "Working with your advisor on co-authored papers"
-    ],
-    "published": true,
-    "published_date": "2026-12-03T10:02:51.745398"
   },
   {
     "title": "Deep Learning for Image Analysis in Materials Science",
@@ -333,7 +310,7 @@
       "Tools: PyTorch, fastai, and ImageJ integration",
       "Publishing ML-enhanced materials characterization"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-27T17:59:46.991465"
   },
   {
@@ -355,7 +332,7 @@
       "Abstract examples from top journals analyzed",
       "Checklist before you submit"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-21T16:00:04.997704"
   },
   {
@@ -378,7 +355,7 @@
       "Sharing notebooks: Binder, nbviewer, and GitHub",
       "From notebook to paper: the publication workflow"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-06T16:55:26.731762"
   },
   {
@@ -401,7 +378,7 @@
       "Crystallite size calculation with Scherrer equation",
       "Batch processing hundreds of XRD files"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-20T16:52:16.631355"
   },
   {
@@ -424,7 +401,7 @@
       "Adding statistical annotations automatically",
       "Exporting at the right resolution for target journals"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-18T17:05:37.351322"
   },
   {
@@ -447,7 +424,7 @@
       "Building independence while staying aligned",
       "When and how to change advisors if needed"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-16T18:13:51.817264"
   },
   {
@@ -471,7 +448,7 @@
       "Handling overlapping particles with watershed",
       "Batch processing and reporting for large datasets"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-24T19:26:26.974352"
   },
   {
@@ -493,7 +470,7 @@
       "Networking at conferences without being awkward",
       "What to do after the conference to maximize impact"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-12-11T01:20:46.358518"
   },
   {
@@ -516,7 +493,7 @@
       "Getting credit for your open science contributions",
       "Balancing openness with competition concerns"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-17T17:30:04.097556"
   },
   {
@@ -540,7 +517,7 @@
       "LaTeX template for funding agency reports",
       "Setting up a quarterly report generation pipeline"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-26T18:17:08.303686"
   },
   {
@@ -563,7 +540,7 @@
       "Writing groups and accountability partners",
       "From daily writing to finished manuscripts"
     ],
-    "published": true,
+    "published": false,
     "published_date": "2026-11-28T16:44:47.858239"
   }
 ]
