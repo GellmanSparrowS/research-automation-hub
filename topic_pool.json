@@ -332,8 +332,8 @@
       "Abstract examples from top journals analyzed",
       "Checklist before you submit"
     ],
-    "published": false,
-    "published_date": "2026-11-21T16:00:04.997704"
+    "published": true,
+    "published_date": "2026-12-13T23:37:57.615326"
   },
   {
     "title": "Jupyter Notebooks for Reproducible Research: Best Practices",
