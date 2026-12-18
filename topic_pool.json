@@ -241,8 +241,8 @@
       "SEO tips so people find your page",
       "Updating your site painlessly"
     ],
-    "published": false,
-    "published_date": "2026-12-04T16:46:18.409911"
+    "published": true,
+    "published_date": "2026-12-18T14:49:45.632140"
   },
   {
     "title": "Reproducible Research: Docker and Conda Environments for Scientists",
