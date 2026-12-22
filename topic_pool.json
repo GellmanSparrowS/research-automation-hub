@@ -493,8 +493,8 @@
       "Getting credit for your open science contributions",
       "Balancing openness with competition concerns"
     ],
-    "published": false,
-    "published_date": "2026-11-17T17:30:04.097556"
+    "published": true,
+    "published_date": "2026-12-22T15:42:20.826200"
   },
   {
     "title": "Automating Grant Progress Reports with Python and LaTeX",
